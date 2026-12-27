@@ -1,100 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5WF5R8JD');</script>
-<!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="author" content="Recep Can Yavas">
-<meta name="description" content="How to use Recep's Paper Reviewer v3.3.1 for pre-submission manuscript reviews.">
-<link rel="stylesheet" href="jemdoc.css" type="text/css">
-<title>Recep's Paper Reviewer | Recep Can Yavas</title>
-<style>
-.reviewer-body { max-width: 50rem; }
-.reviewer-body p { line-height: 1.5; }
-.reviewer-download { margin: 1em 0 1.2em; }
-.reviewer-download a { display: inline-block; border: 1px solid #b6c8df; background: #f0f5fa; padding: .55em .8em; font-weight: bold; }
-.reviewer-download a:hover { border-bottom: 1px solid #224b8d; }
-.review-flow { list-style: none; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1.1rem; margin: .8em 0 1.5em; padding: 0; }
-.review-flow li { position: relative; border: 1px solid #c8d2e0; border-top: 3px solid #527bbd; background: #f7f9fb; padding: .8em .65em; margin: 0; line-height: 1.42; }
-.review-flow li:not(:last-child)::after { content: ""; position: absolute; top: 49%; right: -0.85rem; width: .6rem; height: .6rem; border-top: 2px solid #527bbd; border-right: 2px solid #527bbd; transform: rotate(45deg); }
-.review-flow strong { display: block; color: #224b8d; margin: .3em 0 .4em; font-size: 1.03em; }
-.flow-number { color: #555; font-size: .85em; font-weight: bold; }
-.review-example { border: 1px solid #d0d9e4; padding: .8em 1em; margin: 1em 0; background: #fafbfc; }
-.reviewer-body dt { font-weight: bold; margin-top: .7em; }
-.reviewer-body dd { margin-left: 0; line-height: 1.45; }
-.review-example p:last-child { margin-bottom: 0; }
-.review-prompt { border: 1px solid #c8d2e0; background: #f7f9fb; padding: .75em 1em; white-space: pre-wrap; overflow-wrap: anywhere; font-family: inherit; font-size: 1em; line-height: 1.5; }
-.review-note { color: #555; font-size: .94em; }
-@media (max-width: 820px) {
-  .review-flow { grid-template-columns: 1fr 1fr; }
-  .review-flow li:nth-child(2)::after { display: none; }
-}
-@media (max-width: 640px) {
-  #tlayout, #tlayout > tbody, #tlayout > tbody > tr, #tlayout #layout-menu, #tlayout #layout-content { display: block; box-sizing: border-box; width: 100%; }
-  #layout-menu .menu-item { display: inline-block; margin-right: .5em; }
-  #tlayout #layout-menu { white-space: normal; padding-bottom: .5em; }
-  .review-flow { grid-template-columns: 1fr; gap: 1rem; }
-  .review-flow li:not(:last-child)::after, .review-flow li:nth-child(2)::after { display: block; top: auto; right: 50%; bottom: -.8rem; transform: rotate(135deg); }
-}
-</style>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=index.html">
+<link rel="canonical" href="https://recepcyavas.github.io/">
+<title>Recep Can Yavas</title>
 </head>
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5WF5R8JD"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-<table summary="Table for page layout" id="tlayout">
-<tr valign="top">
-<td id="layout-menu">
-<div class="menu-category">Recep Can Yavas</div>
-<div class="menu-item"><a href="index.html">Home</a></div>
-<div class="menu-item"><a href="publication.html">Publications</a></div>
-<div class="menu-item"><a href="teaching.html">Teaching</a></div>
-<div class="menu-item"><a href="ai-essays.html">AI Essays and Stuff</a></div>
-<div class="menu-item"><a href="paper-reviewer.html" class="current">Paper Reviewer</a></div>
-<div class="menu-item"><a href="nba_stats_with_visuals/">NBA Project</a></div>
-</td>
-<td id="layout-content">
-<div class="reviewer-body">
-<div id="toptitle"><h1>Recep's Paper Reviewer</h1></div>
-
-<p>I developed this protocol to help researchers obtain a detailed review of their own manuscripts before submission. The reviewer reads the paper with the distance of a knowledgeable referee and offers the practical help of a coauthor. It evaluates the scientific contribution, the evidence and the exposition, and proposes concrete fixes. The author decides whether to apply them. The protocol is intended for reviewing your own work, not for confidential journal peer reviews.</p>
-<p class="reviewer-download"><a href="RecepsPaperReviewer_v3.3.1.txt" download="RecepsPaperReviewer_v3.3.1.txt">Download the protocol (TXT)</a><br><span class="review-note">Version 3.3.1, October 20, 2026. The single file also contains the report templates and a check script.</span></p>
-
-<h2>How to run a review</h2>
-<ol class="review-flow" aria-label="Four steps to run a paper review">
-<li><span class="flow-number">Step 1</span><strong>Provide the paper</strong>Attach the protocol, manuscript, bibliography and figures. Name the target venue.</li>
-<li><span class="flow-number">Step 2</span><strong>Agree on the plan</strong>The reviewer explains the scope, depths of checks, estimated time and questions. Reply "go" to accept the plan or ask for changes.</li>
-<li><span class="flow-number">Step 3</span><strong>Inspect the paper</strong>The reviewer starts with a fresh reading before considering the author's earlier decisions, checks the agreed items and challenges its own findings.</li>
-<li><span class="flow-number">Step 4</span><strong>Read and decide</strong>Review the LaTeX and PDF report, inspect the evidence and decide which repairs to apply.</li>
-</ol>
-<p>Use the most capable model available to you at its highest reasoning setting. Give the reviewer the LaTeX source as well as the PDF when possible, so it can specify exactly which lines to change. Add data and code if you want numerical results rerun. Earlier reviews, author decisions and your own writing rules may also be useful.</p>
-<pre class="review-prompt">Run RecepsPaperReviewer_v3.3.1 on the attached paper. Target venue: [venue]. Agree the plan with me first.</pre>
-<p>For a substantial journal paper, allow one to several hours. The protocol expects a report of roughly 20 to 40 pages of substantive review, plus the audit appendices. Short conference papers may need less. If time is limited, state the limit at the outset and agree on the checks to prioritize.</p>
-
-<h2>What gets checked</h2>
-<p>The reviewer begins with a fresh reading before examining earlier reviews or author notes. It then checks the novelty and motivation, definitions, citations, mathematics or methods, figures and numerical results, and the exposition. It also looks for ways to improve the work. Prior familiarity and any unavailable checks are disclosed.</p>
-<p>By default, citations are checked against bibliographic records and every mathematical proof is followed, including those in the appendices. For an important citation, request a <em>deep</em> check of the source itself, including its assumptions and the exact passage cited. For a difficult proof, request a <em>heavy</em> step-by-step check, with a separate report. You can also request more extensive literature searches and rerun experiments. Agree on which items warrant extra effort; these checks may take considerably longer.</p>
-
-<h2>What a finding looks like</h2>
-<p>The report distinguishes the seriousness of an issue from the confidence in its diagnosis. It quotes the relevant passage and provides the evidence and consequences of the problem. When a paper has a credible path to publication, the reviewer supplies exact repairs in coauthor mode. When the central result needs substantial further work, rescue mode prioritizes the research needed to resolve the decisive issues.</p>
-<div class="review-example">
-<p><strong>Illustrative finding (invented example)</strong></p>
-<dl>
-<dt>Major issue: conclusion exceeds the experimental evidence</dt><dd><em>Location:</em> Conclusion, first paragraph. "Method A consistently outperforms method B at every noise level."</dd>
-<dt>Evidence (manuscript): verified</dt><dd>The reported experiments compare the two methods at only two noise levels, and Method A performs better at both. The paper contains no result establishing the comparison at other noise levels.</dd>
-<dt>Exact fix in coauthor mode</dt><dd>Replace the quoted sentence with: "Method A outperforms method B at both tested noise levels." This repair is sufficient only if a claim covering all noise levels is not essential to the paper's contribution; otherwise the report must identify the further analysis or experiments needed.</dd>
-</dl>
-</div>
-<p>The main report contains 22 chapters and five audit appendices, along with indexes of findings and fixes. It explains the scientific verdict and records what was checked, at what depth, and what could not be verified. Check the evidence and the proposed fixes before deciding which changes to apply. The protocol cannot certify the correctness of the work or predict acceptance.</p>
-</div>
-</td></tr>
-</table>
+<p><a href="index.html">Return to the homepage</a></p>
 </body>
 </html>
