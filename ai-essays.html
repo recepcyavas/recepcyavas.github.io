@@ -11,7 +11,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta name="google-site-verification" content="gy20RL_vsAFz37tL8y6_9r7vVvrGnhKotMrW6olh50Y" />
 <meta name="author" content="Recep Can Yavas" />
-<meta name="description" content="AI essays and materials by Recep Can Yavas" />
+<meta name="description" content="AI talks, slides, and essays by Recep Can Yavas" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="keywords" content="Recep Can Yavas, Bilkent University, Information Theory, Finite-blocklength channel coding, Variable-length feedback codes" />
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
@@ -19,7 +19,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="stylesheet" href="bibtex.css" type="text/css" />
 <title>AI Essays and Stuff | Recep Can Yavas</title>
 <style type="text/css">
-.essay-entry { max-width: 48rem; }
+.essay-entry, .talk-entry { max-width: 48rem; }
+.talk-entry { margin-bottom: 1.4em; }
+.talk-meta { color: #555; font-size: 0.92em; margin-bottom: 0.55em; }
+.section-links { margin-bottom: 1.1em; }
 .essay-cover { display: block; width: 100%; height: auto; margin: 0.8em 0 1em; }
 @media (max-width: 640px) {
   #tlayout, #tlayout > tbody, #tlayout > tbody > tr, #tlayout #layout-menu, #tlayout #layout-content { display: block; box-sizing: border-box; width: 100%; }
@@ -48,9 +51,78 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h1>AI Essays and Stuff</h1>
 </div>
 
+<p class="section-links"><a href="#ai-talks">AI Talks</a> &nbsp; | &nbsp; <a href="#essays">Essays</a></p>
+
+<h2 id="ai-talks">AI Talks</h2>
+
+<div class="talk-entry" id="metu-2026">
+<h3>Being on the Same Page with AI: How I Build and Use My Research Workflows</h3>
+<p class="talk-meta">Department of Electrical and Electronics Engineering, Middle East Technical University, Ankara, Türkiye &middot; October 23, 2026</p>
+<p>I want AI agents to review and write papers according to the standards I apply to my own research, with progressively less supervision. This requires making explicit many decisions that normally depend on a researcher's experience, judgment, and taste. I describe how I develop and test protocols for research, paper writing, and reviewing, using concrete examples from my own work. I also discuss how to evaluate an agent's work, when to stop, and how to balance the quality of a result against the time and computational effort spent obtaining it.</p>
+<p><a href="slides/2026-10-23_Being_on_the_Same_Page_with_AI.pdf">Slides (English, PDF)</a></p>
+</div>
+
+<div class="talk-entry" id="ie-2026">
+<h3>How Many Prompts from an Idea to a Published Paper?</h3>
+<p class="talk-meta">Industrial Engineering Seminar, Bilkent University, Ankara, Türkiye &middot; October 9, 2026</p>
+<p>Imagine taking an undeveloped research idea to a published paper as its sole author, using only a mobile phone. The agents may use computers and tools, but all my work must proceed through prompting, from developing the idea and finding the literature to producing proofs or data analysis, drafting the paper, and responding to reviewers. I do not know how many prompts this would take, but I suspect fewer than you expect. I describe the workflow I am developing, in which agents and subagents share a folder and write documents for one another. Through detailed protocols, I aim to convey my research standards and writing taste. The harder question is whether these agents can eventually make research decisions as well as the researcher.</p>
+<p><a href="slides/2026-10-09_How_Many_Prompts_from_an_Idea_to_a_Published_Paper.pdf">Slides (English, PDF)</a></p>
+</div>
+
+<div class="talk-entry" id="navier-stokes-ai-2026">
+<h3>Navier–Stokes x AI</h3>
+<p class="talk-meta">Bilkent AI Society, online seminar (with Irmak Taylan Karpuzcu) &middot; October 6, 2026</p>
+<p>As AI becomes capable of solving more mathematical problems, understanding and communicating the results becomes an increasingly important part of research. I discuss how I select problems, organize AI agents to explore different proof strategies, and develop separate workflows for verification, paper writing, and independent reviewing. Using examples from information theory, I consider what it takes to turn a mathematical result into a useful contribution to the field and how our expectations of researchers may change.</p>
+<p><a href="slides/2026-10-06_Navier_Stokes_x_AI.pdf">Slides (Turkish, PDF)</a></p>
+</div>
+
+<div class="talk-entry" id="eee-2026">
+<h3>How I Use AI Tools in My Information Theory Research</h3>
+<p class="talk-meta">EEE 591/592 Graduate Seminar, Bilkent University, Ankara, Türkiye &middot; October 2, 2026</p>
+<p>I begin with my recent work on posterior matching and a tight second-order converse for variable-length feedback coding, which characterizes the optimal rate of approach to capacity as the expected transmission length grows. The main focus is how I use ChatGPT and Claude throughout the research process: how I present mathematical problems, organize work, explore alternatives, and verify the arguments they produce. I share examples from proof development, simulations, and technical writing, with an emphasis on turning iterative exchanges into a coherent manuscript that preserves mathematical precision and my own writing style.</p>
+<p><a href="slides/2026-10-02_How_I_Use_AI_Tools_in_My_Information_Theory_Research.pdf">Slides (English, PDF)</a></p>
+</div>
+
+<div class="talk-entry" id="ankara-medicine-2026">
+<h3>How Can We Use AI Effectively? An Engineer’s Perspective</h3>
+<p class="talk-meta">Ankara University School of Medicine, Ankara, Türkiye &middot; September 30, 2026</p>
+<p>Drawing on my experience as an information theory researcher and teacher, I discuss how to use AI tools in demanding professional work. I illustrate how I give context, define the desired outcome, evaluate responses, and turn recurring mistakes into explicit rules. I show examples from my mathematical research and discuss how similar workflows can be used in medical research, particularly when reading and reviewing manuscripts. I also discuss how to use multiple AI tools to obtain independent feedback and how to decide whether their outputs meet the standards of one's own field.</p>
+<p><a href="slides/2026-09-30_How_Can_We_Use_AI_Effectively.pdf">Slides (Turkish, PDF)</a></p>
+</div>
+
+<div class="talk-entry" id="ge100-2026">
+<h3>How to Look Like a Good Student Using AI: A Practical Guide</h3>
+<p class="talk-meta">GE100, Bilkent University, ODEON, Ankara, Türkiye &middot; September 10, 2026</p>
+<p>I begin with a research problem I had been working on for years and describe how AI helped me make progress. I then imagine returning to university as an 18-year-old with what I now know about AI. How could I use these tools to look like a good student, and what would I actually learn in the process? I discuss which parts of a task to delegate, how much to delegate, and when to do so. My main point is that the capabilities students have with AI and those they have without it should both grow during university.</p>
+<p><a href="slides/2026-09-10_How_to_Look_Like_a_Good_Student_Using_AI.pdf">Slides (Turkish, PDF)</a> &nbsp; <a href="https://youtu.be/reFR8HHxRgU">YouTube</a></p>
+</div>
+
+<div class="talk-entry" id="teaching-ai-2026">
+<h3>Teaching with AI: A Practical Starting Point for Faculty</h3>
+<p class="talk-meta">Bilkent University faculty seminar, Ankara, Türkiye &middot; September 8, 2026</p>
+<p>Following the Teaching with AI seminar I attended at Harvard Business School, I share practical ways for faculty members to incorporate AI into their work. I demonstrate a custom GPT designed to help students improve the way they direct AI, and discuss educational assignments, grading tools, and the use of AI to review teaching materials. I focus on defining what a good result looks like, making expert judgment explicit, and giving feedback that helps the model improve its output.</p>
+<p><a href="slides/2026-09-08_Teaching_with_AI.pdf">Slides (English, PDF)</a></p>
+</div>
+
+<div class="talk-entry" id="economics-2026">
+<h3>Using AI in Our Professional Lives: A Practical Guide for Students and Researchers</h3>
+<p class="talk-meta">Seminar for economics students and researchers, Bilkent University, Ankara, Türkiye &middot; April 15, 2026</p>
+<p>AI tools can accelerate work in one's own field and make projects outside one's expertise possible. For students learning the material itself, however, delegating the same tasks may come at the cost of developing the skills they need. I discuss these differences using examples from research, teaching, and personal projects, as well as survey responses from Bilkent's Electrical and Electronics Engineering department. I offer practical suggestions for defining a task, evaluating AI-generated work, and using these tools without becoming dependent on them.</p>
+<p><a href="slides/2026-04-15_Using_AI_in_Our_Professional_Lives_Economics.pdf">Slides (English, PDF)</a></p>
+</div>
+
+<div class="talk-entry" id="ge304-2026">
+<h3>Using AI in Our Professional Lives: A Practical Guide for Engineering Students and Researchers</h3>
+<p class="talk-meta">GE304 Seminar, Bilkent University, Ankara, Türkiye &middot; March 30, 2026</p>
+<p>Using AI well is a learnable skill. Drawing on a survey of our department and examples from my own engineering research and personal projects, I discuss three modes of AI use: working as an expert, exploring a hobby, and learning as a student. Each calls for a different approach to deciding what to delegate and how to evaluate the result. I also share practical ways to set rules and constraints, give effective feedback, verify mathematical and computational outputs, and use AI to study more effectively.</p>
+<p><a href="slides/2026-03-30_Using_AI_in_Our_Professional_Lives_GE304.pdf">Slides (English, PDF)</a></p>
+</div>
+
+<h2 id="essays">Essays</h2>
+
 <!-- Add new entries above the most recent essay. -->
 <div class="essay-entry" id="riemann-tale">
-<h2>A Tale of How the Riemann Hypothesis Fell</h2>
+<h3>A Tale of How the Riemann Hypothesis Fell</h3>
 <img class="essay-cover" src="essays/riemann-tale-cover.png" alt="Naruto clones explore muddy forest paths around a mountain while a miner tries to dig a tunnel." width="1536" height="1024" />
 <p>How far can you get with “Prove the Riemann Hypothesis. Make no mistake”? I don't know what Levent Alpöge actually typed. But I do know that on some of my own research problems, I've paid good money just to type “continue.” The part that takes some judgment is knowing when to say it again and when to tell the model it has spent four hours going in circles.</p>
 <p>In “A Tale of How the Riemann Hypothesis Fell,” I wanted to show what some of this already looks like from my desk. How do I decide which ideas to pursue? What does Lean settle for me, and why did I still need 135 slides to teach myself my very own proof? There's also a fun analogy with Naruto. If you're curious why all of this has made doing math more fun for me, when many others feel the opposite, feel free to read my story and comment on it (takes about 15 minutes to read).</p>
@@ -58,28 +130,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <div class="essay-entry" id="when-ai-written-became-an-insult">
-<h2>When “AI-Written” Became an Insult</h2>
+<h3>When “AI-Written” Became an Insult</h3>
 <p>I get annoyed when “AI-written” is used as another way of saying “badly written.” I want careless papers rejected too. But serious research effort can go into an AI workflow long before it produces a manuscript. If we judge only how easy that final step looks, we miss much of the work.</p>
 <p><a href="essays/when-ai-written-became-an-insult-v2.pdf">Read the PDF</a> &nbsp; <a href="essays/when-ai-written-became-an-insult-v2.pdf" download="When_AI_Written_Became_an_Insult.pdf">Download the PDF</a></p>
 </div>
 
 <div class="essay-entry" id="teaching-ai-to-replace-my-research-decisions">
-<h2>Teaching AI to Replace My Research Decisions</h2>
+<h3>Teaching AI to Replace My Research Decisions</h3>
 <p>I am spending a considerable part of my research time trying to make myself jobless. I want AI to learn how I choose problems, judge arguments, and write papers, until it no longer needs me to supervise every decision. I keep hearing that research requires too much judgment to be automated. That is precisely the part I am trying to teach.</p>
 <p><a href="essays/teaching-ai-to-replace-my-research-decisions-v2.pdf">Read the PDF</a> &nbsp; <a href="essays/teaching-ai-to-replace-my-research-decisions-v2.pdf" download="Teaching_AI_to_Replace_My_Research_Decisions.pdf">Download the PDF</a></p>
 </div>
 
 <div class="essay-entry" id="what-is-an-acceptance-worth">
-<h2>What Is an Acceptance Worth?</h2>
+<h3>What Is an Acceptance Worth?</h3>
 <p>I find it increasingly hard to know what to be happy about in research. From where I sit, papers are multiplying much faster than the attention available to read them. I have less and less confidence in the quality of reviews, while everyone seems overwhelmed by the work they are supposed to evaluate. At the same time, I increasingly feel that whatever I can do, AI can do better if I train it well enough. I can still be interested in a result while feeling less certain about what achieving it means.</p>
 <p><a href="essays/what-is-an-acceptance-worth-v2.pdf">Read the PDF</a> &nbsp; <a href="essays/what-is-an-acceptance-worth-v2.pdf" download="What_Is_an_Acceptance_Worth.pdf">Download the PDF</a></p>
 </div>
 
 <div class="essay-entry" id="is-mathematical-research-becoming-pay-to-win">
-<h2>Is Mathematical Research Becoming Pay-to-Win?</h2>
-<p>I feel weird about doing mathematical research using AI. It may have become too much of a “pay-to-win” activity.</p>
+<h3>Is Mathematical Research Becoming Pay-to-Win?</h3>
+<p>I feel weird about doing mathematical research using AI. It may have become too much of a “pay-to-win” activity. Math research used to be cheap. You needed a pen, paper, and time to think. Now I worry that the pressure to produce stronger results is also becoming pressure to spend more.</p>
 <p><a href="essays/is-mathematical-research-becoming-pay-to-win-v2.pdf">Read the PDF</a> &nbsp; <a href="essays/is-mathematical-research-becoming-pay-to-win-v2.pdf" download="Is_Mathematical_Research_Becoming_Pay_to_Win.pdf">Download the PDF</a></p>
 </div>
+<div class="essay-entry" id="using-ai-well-requires-skills">
+<h3>Using AI Well Requires the Skills It Threatens to Replace</h3>
+<p>Using AI well requires the judgment that develops through doing difficult work. I can use AI to accelerate my research because I have the expertise to evaluate what it produces. For a student still building that expertise, the same shortcuts can come at the cost of learning. I discuss this tension through examples from my own work and a survey of 130 members of Bilkent's Electrical and Electronics Engineering department.</p>
+<p><a href="essays/AI-use-Yavas.pdf">Read the PDF</a> &nbsp; <a href="essays/AI-use-Yavas.pdf" download="AI-use-Yavas.pdf">Download the PDF</a></p>
+</div>
+
 </td>
 </tr>
 </table>
